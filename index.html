@@ -2,22 +2,50 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Comercio electronico</title>
+    <title>Urban Pack | Inicio</title>
+    <style>
+        
+        body { font-family: sans-serif; text-align: center; margin: 0; padding: 0; background-color: #f9f9f9; }
+        header { background: #222; color: white; padding: 20px; }
+        
+         /* Estilo del menú de navegación */
+        nav ul { list-style: none; padding: 0; margin: 15px 0 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: #fff; text-decoration: none; font-weight: bold; font-size: 15px; }
+        nav a:hover { color: #0071e3; }
+
+        /* Contenido principal */
+        main { padding: 40px 20px; }
+        .producto { border: 1px solid #ccc; background: white; max-width: 300px; margin: 20px auto; padding: 15px; border-radius: 5px; }
+        .producto img { width: 100%; height: auto; border-radius: 3px; }
+        button { background: #0071e3; color: white; border: none; padding: 10px 20px; cursor: pointer; font-weight: bold; border-radius: 4px; }
+        button:hover { background: #005bb5; }
+    </style>
 </head>
 <body>
-    
-    <h1>EQUIPAJE DIARIO</h1>
-    <ul>
-        <li><a href="quienes_somos.html">Quienes somos</a>
-        <li><a href="productos.html">Nuestros productos</a>
-        <li><a href="reservas.html">Tus reservas</a>
-        <li><a href="ubicacion.html">Ubicacion</a>
-        <li><a href="contactos.html">Contactanos</a>
 
-    </ul>
+    /* Encabezado */
+    <header>
+        <div style="font-size: 26px; font-weight: bold;">Equipaje Diario</div>
+        <nav>
+            <ul>
+                <li><a href="quienes_somos.html">Quienes somos</a></li>
+                <li><a href="productos.html">Nuestros productos</a></li>
+                <li><a href="reservas.html">Tus reservas</a></li>
+                <li><a href="ubicacion.html">Ubicacion</a></li>
+                <li><a href="contactos.html">Contactanos</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h3>pagina de inicio</h3>
+
+    <main>
+        <p>El equipaje perfecto para todos los días.</p>
+        <div class="producto">
+            <img src="imagenes/istockphoto-2149868249-612x612.jpg" alt="Mochila">
+        </div>
+    </main>
 
 </body>
 </html>
+
+
