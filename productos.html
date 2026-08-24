@@ -2,17 +2,120 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Productos</title>
+    <title>Equipaje Diario</title>
+    <style>
+        
+        body { 
+            font-family: sans-serif; 
+            text-align: center; 
+            margin: 0;
+            padding: 0; 
+            background-color: #f9f9f9; 
+        }
+
+        header { 
+            background: #222; 
+            color: white; 
+            padding: 20px; 
+        }
+        
+        /* Menu */
+        nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 15px 0 0; 
+            display: flex; 
+            justify-content: center; 
+            gap: 20px; 
+        }
+
+        nav a { 
+            color: #fff; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 15px; 
+        }
+
+        nav a:hover { 
+            color: #0071e3; 
+        }
+
+
+        /* Principal*/
+        main { 
+            padding: 40px 20px; 
+            display: flex;          
+            justify-content: center; 
+            gap: 20px;              
+            flex-wrap: wrap;        
+        }
+        
+        .producto { 
+            border: 1px solid #ccc; 
+            background: white; 
+            max-width: 300px; 
+            margin: 20px auto; 
+            padding: 15px; 
+            border-radius: 5px; 
+        }
+
+        .producto img { 
+            width: 80%; 
+            height: 150px; 
+            object-fit: cover;
+            border-radius: 3px; 
+        }
+
+        button { 
+            background: #0071e3; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            border-radius: 4px; 
+        }
+
+        button:hover { 
+            background: #005bb5; 
+        }
+
+    </style>
 </head>
+
 <body>
-    
-    <h1>PRODUCTOS</h1>
+    <header>
+        <div style="font-size: 26px; font-weight: bold;">Equipaje Diario</div>
+        <nav>
+            <ul>
+                <a href="index.html">Inicio</a>
+                <a href="reservas.html">Tus reservas</a>
+            </ul>
+        </nav>
+    </header>
+    <main>
 
-    <li><a href="mochilas.html">Mochilas</a>
-    <li><a href="lentes.html">Lentes</a>
-    <li><a href="termos.html">Termos</a>
+        <!--Mochila-->
+        <div class="producto">
+            <img src="imagenes/Mochilas.jpg" alt="Mochila">
+            <h3>Mochilas</h3>
+            <button>Comprar</button>
+        </div>
 
-    <li><li><li><a href="index.html">Pagina principal</a>
+        <!--Lentes-->
+        <div class="producto">
+            <img src="imagenes/Lentes.jpg" alt="Lentes">
+            <h3>Lentes</h3>
+            <button>Comprar</button>
+        </div>
+
+        <!--Termo-->
+        <div class="producto">
+            <img src="imagenes/Termos.webp" alt="Termo">
+            <h3>Termos</h3>
+            <button>Comprar</button>
+        </div>
+
+    </main>
 </body>
 </html>
