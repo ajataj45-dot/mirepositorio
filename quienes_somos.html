@@ -2,18 +2,104 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Quienes somos</title>
+    <title>Quiénes Somos - Equipaje Diario</title>
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        header {
+            background: #222;
+            color: white;
+            padding: 20px;
+        }
+        /* Menú */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 15px 0 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 15px;
+        }
+        nav a:hover {
+            color: #0071e3;
+        }
+        /* Principal */
+        main {
+            padding: 40px 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+    
+        .seccion-texto {
+            background: white;
+            padding: 30px;
+            margin: 20px auto;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            text-align: left;
+            line-height: 1.6;
+        }
+        .seccion-texto h2 {
+            color: #037ef8;
+            margin-top: 0;
+        }
+        .valores-lista {
+            padding-left: 20px;
+        }
+        .valores-lista li {
+            margin-bottom: 10px;
+        }
+
+    </style>
 </head>
 <body>
-        <h1>NOSOTROS</h1>
 
-        <h4>Nacimos con una misión clara: ofrecer productos de alta calidad 
-            que se adapten a tu estilo de vida, sin complicaciones y directamente 
-            hasta la puerta de tu casa. Nos esforzamos por seleccionar 
-            cuidadosamente cada artículo de nuestro catálogo, garantizando 
-            que cumpla con los estándares que tú te mereces.</h4>
-    
-        <a href="index.html">Pagina principal</a>
+    <header>
+        <div style="font-size: 26px; font-weight: bold;">Equipaje Diario</div>
+        <nav>
+            <ul>
+                <a href="index.html">Inicio</a>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        
+        <div class="seccion-texto">
+            <h2>Nuestra Historia</h2>
+            <p>En <strong>Equipaje Diario</strong> nacimos con la idea de que tu 
+                mochila o bolso no debe ser una carga, sino tu mejor aliado. 
+                Comenzamos como un pequeño proyecto local buscando el equilibrio 
+                perfecto entre comodidad, resistencia y estilo para el día a día urbano.</p>
+        </div>
+
+        <div class="seccion-texto">
+            <h2>Misión</h2>
+            <p>Proveer soluciones de equipaje práctico, duradero y accesible para estudiantes, profesionales y viajeros cotidianos, facilitando el transporte seguro de sus pertenencias en cada jornada.</p>
+        </div>
+
+        <div class="seccion-texto">
+            <h2>Nuestros Valores</h2>
+            <ul class="valores-lista">
+                <li><strong>Calidad:</strong> Seleccionamos materiales resistentes al desgaste diario.</li>
+                <li><strong>Funcionalidad:</strong> Diseños pensados en la organización inteligente.</li>
+                <li><strong>Compromiso:</strong> Ofrecemos una atención cercana y soluciones reales a nuestros clientes.</li>
+            </ul>
+        </div>
+
+    </main>
+
 </body>
 </html>
