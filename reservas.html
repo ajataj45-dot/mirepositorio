@@ -2,53 +2,132 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Reservas</title>
+    <title>Equipaje Diario - Reservas</title>
+    <style>
+        
+        body { 
+            font-family: sans-serif; 
+            text-align: center; 
+            margin: 0;
+            padding: 0; 
+            background-color: #f9f9f9; 
+        }
+
+        header { 
+            background: #222; 
+            color: white; 
+            padding: 20px; 
+        }
+        
+        /* Menu */
+        nav ul { 
+            list-style: none; 
+            padding: 0; 
+            margin: 15px 0 0; 
+            display: flex; 
+            justify-content: center; 
+            gap: 20px; 
+        }
+
+        nav a { 
+            color: #fff; 
+            text-decoration: none; 
+            font-weight: bold; 
+            font-size: 15px; 
+        }
+
+        nav a:hover { 
+            color: #0071e3; 
+        }
+
+
+        /* Principal*/
+        main { 
+            padding: 40px 20px; 
+        }
+        
+        .producto { 
+            border: 1px solid #ccc; 
+            background: white; 
+            max-width: 300px; 
+            margin: 20px auto; 
+            padding: 15px; 
+            border-radius: 5px; 
+        }
+
+        .producto img { 
+            width: 100%; 
+            height: auto; 
+            border-radius: 3px; 
+        }
+
+        button { 
+            background: #0071e3; 
+            color: white; 
+            border: none; 
+            padding: 10px 20px; 
+            cursor: pointer; 
+            font-weight: bold; 
+            border-radius: 4px; 
+        }
+
+        button:hover { 
+            background: #005bb5; 
+        }
+
+    </style>
 </head>
+
 <body>
-    
-    <h1>TUS RESERVAS</h1>
 
-    <table border="1">
-        <tr>
-            <th>Producto</th><th>Fecha de envio</th><th>Condicion de pago</th>
-        </tr>
-        <tr>
-            <th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th>
-            <th>
-                <a href="index.html">
-                    <button>Cancelar</button>
-                </a>
-            </th>
-        </tr>
-        <tr>
-            <th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th>
-            <th>
-                <a href="index.html">
-                    <button>Cancelar</button>
-                </a>
-            </th>
-        </tr>
-        <tr>
-            <th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th>
-            <th>
-                <a href="index.html">
-                    <button>Cancelar</button>
-                </a>
-            </th>
-        </tr>
-        <tr>
-            <th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th>
-            <th>
-                <a href="index.html">
-                    <button>Cancelar</button>
-                </a>
-            </th>
-        </tr>
+    <header>
+        <div style="font-size: 26px; font-weight: bold;">Equipaje Diario</div>
+        <nav>
+            <ul>
+                <a href="index.html">Inicio</a>
+                <a href="productos.html">Productos</a>
+            </ul>
+        </nav>
+    </header>
 
+    <main>
 
-    </table>
-
+        <table border="1" style="margin: 0 auto 30px auto; border-collapse: collapse; 
+        background: white;">
+        
+            <tr>
+                <th>Producto</th>
+                <th>Fecha de envio</th>
+                <th>Condicion de pago</th>
+                <th>Accion</th>
+            </tr>
+            <tr>
+                <td>Mochila</td>
+                <td>28/08/2026</td>
+                <td>Efectivo</td>
+                <td>
+                    <a href="index.html"><button>Cancelar</button></a>
+                </td>
+            </tr>
+            <tr>
+                <td>Lentes</td>
+                <td>30/08/2026</td>
+                <td>Tarjeta</td>
+                <td>
+                    <a href="index.html"><button>Cancelar</button></a>
+                </td>
+            </tr>
+            <tr>
+                <td>Termo</td>
+                <td>02/09/2026</td>
+                <td>Transferencia</td>
+                <td>
+                    <a href="index.html"><button>Cancelar</button></a>
+                </td>
+            </tr>
+        </table>
+    </main>
 
 </body>
 </html>
+
